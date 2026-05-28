@@ -1,0 +1,89 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #0f172a;
+    color: white;
+    margin: 0;
+}
+
+.skills {
+    max-width: 900pt;
+    margin: auto;
+    padding: 60pt 20pt;
+}
+
+h2 {
+    text-align: center;
+    font-size: 36pt;
+    margin-bottom: 10pt;
+}
+
+.subtitle {
+    text-align: center;
+    color: #94a3b8;
+    margin-bottom: 40pt;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40pt;
+}
+
+.skill-category h2 {
+    margin-bottom: 15pt;
+    font-size: 18pt;
+}
+
+.skill {
+    margin-bottom: 18pt;
+}
+
+.skill span {
+    display: block;
+    margin-bottom: 5pt;
+}
+
+.bar {
+    
+    width: 100%;
+    height: 10pt;
+    background: #1e293b;
+    border-radius: 6pt;
+}
+
+.progress {
+    height: 100%;
+    border-radius: 6pt;
+}
+
+/* Skill levels */
+
+.python { 
+    width: 90%; background: #38bdf8;
+}
+.java { 
+    width: 80%; background: #38bdf8;
+}
+.js { 
+    width: 20%; background: #38bdf8;
+}
+
+.html { 
+    width: 90%; background: #22c55e;
+}
+.css { 
+    width: 85%; background: #22c55e;
+}
+
+.git { 
+    width: 50%; background: #f59e0b;
+}
+.ds { 
+    width: 80%; background: #a78bfa;
+}
+.algo { 
+    width: 75%; background: #a78bfa;
+}
+.oop { 
+    width: 85%; background: #a78bfa;
+}

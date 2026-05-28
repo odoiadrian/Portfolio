@@ -1,0 +1,39 @@
+label {
+    display: block;
+    margin-top: 10pt;
+    margin-bottom: 5pt;
+}
+
+input {
+    width: 90%;
+    padding: 9pt;
+    margin-bottom: 12pt;
+    border-radius: 3pt;
+}
+
+textarea {
+    width: 90%;
+    height: 150pt;
+    padding: 9pt;
+    border-radius: 3pt;
+    margin-bottom: 12pt;
+}
+
+button {
+    padding: 10pt 20pt;
+    background: darkgreen;
+    color: white;
+    border-radius: 3pt;
+    cursor: pointer;
+}
+
+.error {
+    border: 2pt solid red;
+    background-color: #ffe5e5;
+}
+
+input:invalid,
+textarea:invalid {
+    border: 2pt solid red;
+    background-color: #ffe5e5;
+}

@@ -1,0 +1,99 @@
+html, body {
+    max-width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    background-size: cover;
+}
+
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+header > * {
+    display: block;
+    padding: 6pt;
+    margin-bottom: 6pt;
+}
+
+header > nav {
+    float: none;
+    font-size: 14pt;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8pt;
+}
+
+nav a {
+    display: block;
+    padding: 8pt;
+}
+
+main {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+figure {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 12pt;
+}
+
+figure img {
+    position: static;
+    width: 60%;
+    max-width: 220pt;
+    height: auto;
+    border-radius: 100%;
+}
+
+main,
+aside {
+    margin: 12pt;
+    max-width: 100%;
+}
+
+section {
+    margin: 16pt;
+    max-width: 100%;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+
+.blog-post {
+    padding: 12pt;
+}
+
+footer nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+
+footer nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12pt;
+    padding: 10pt;
+}
+
+footer nav a img {
+    width: 32pt;
+    height: 32pt;
+    object-fit: contain;
+}

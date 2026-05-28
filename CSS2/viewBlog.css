@@ -1,0 +1,41 @@
+main {
+    display: flex;
+    flex-direction: column !important;
+    align-items: center;
+}
+
+hr {
+    width: 100%;
+    display: block;
+    border: 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.3);
+    margin: 20pt 0;
+}
+
+
+.blog-post {
+    width: 100%;
+    max-width: 800px;
+        display: block;
+    margin: 30pt auto;
+    padding: 20pt;
+    background-color: rgba(0, 0, 0, 0.5);
+    box-sizing: border-box;
+}
+
+.date {
+    font-size: 9pt;
+    color: gray;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.button-style {
+    padding: 10pt 20pt;
+    margin: 10pt;
+    background: darkgreen;
+    color: white;
+    border-radius: 3pt;
+    cursor: pointer;
+    display: inline-block;
+}

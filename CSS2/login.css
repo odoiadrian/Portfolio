@@ -1,0 +1,49 @@
+h2 {
+    margin-bottom: 10pt;
+}
+
+.login-section {
+    grid-column-start: 2;
+    max-width: 450pt;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15pt;
+}
+
+input, textarea {
+    padding: 8pt;
+    border-radius: 5pt;
+}
+
+.form-buttons {
+    display: flex;
+    gap: 10pt;
+}
+
+button {
+    padding: 8pt 15pt;
+    cursor: pointer;
+    border-radius: 5pt;
+    background-color: darkgreen;
+    color: white;
+}
+
+.blog-post {
+    margin-bottom: 25pt;
+}
+
+.date {
+    font-size: 9pt;
+    color: gray;
+}
+
+.title {
+    font-size: 16pt;
+}
+
+.content {
+    margin-top: 10pt;
+}

@@ -1,0 +1,44 @@
+main, aside {
+    margin: 45pt;
+    background-color: rgba(0, 0, 0, 0.5);
+    max-width: 450pt;
+}
+
+
+figure img {
+    position: absolute;
+    right: 0%;
+    width: 50%;
+    border-radius: 100%;
+}
+
+section {
+    margin: 50pt;
+    max-width: inherit;
+}
+
+section {
+    top: 50pt;
+    max-width: 500pt;
+}
+
+figure > * {
+    top: 50pt;
+    right: 0%;
+    font-style: italic;
+}
+
+
+footer nav a {
+    display: inline;
+    size: 30pt;
+    border-radius: 6pt;
+    padding: 20pt;
+}
+
+footer nav img{
+    display: inline;
+    width: 30pt;
+    height: auto;
+}
+

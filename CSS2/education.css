@@ -1,0 +1,33 @@
+main { 
+    padding-top: 50pt;
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+}
+section {
+    width: 30%;
+    height: 80%;
+    border: 5pt;
+    border-color: aliceblue;
+    background-color: rgba(0, 0, 0, 0.5);
+    padding: 10pt;
+}
+
+h2 {
+    text-align: center;
+    margin-bottom: 20pt;
+}
+
+h2:hover {
+    color: lightblue;
+    font-style: italic;
+}
+
+strong, p {
+    display: inline;
+}
+
+.edutype {
+    display: block;
+    margin-top: 10pt;
+}
