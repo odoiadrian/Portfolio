@@ -6,7 +6,7 @@
     <title>Skills</title>
     <link rel="stylesheet" href="../Phase2/CSS2/reset.css">
     <link rel="stylesheet" href="../Phase2/CSS2/all.css">
-    <link rel="stylesheet" href="../Phase2/CSS2/skills.css?v=2">
+    <link rel="stylesheet" href="../Phase2/CSS2/skills.css">
     <link rel="stylesheet" href="../Phase2/CSS2/mobile.css" media="screen and (max-width: 768px)">
     <link rel = "stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins&display=swap">
     <link rel = "stylesheet" href="https://fonts.googleapis.com/css2?family=Inter&display=swap">
