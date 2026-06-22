@@ -1,16 +1,18 @@
 main { 
     padding-top: 50pt;
     width: 100%;
-    display: flex;
+    display: inline-flex;
+    flex-direction: row;
     justify-content: space-around;
 }
 section {
     width: 30%;
-    height: 80%;
+    height: 90%;
     border: 5pt;
     border-color: aliceblue;
     background-color: rgba(0, 0, 0, 0.5);
     padding: 10pt;
+    margin-bottom: 50pt;
 }
 
 h2 {
