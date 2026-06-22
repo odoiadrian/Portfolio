@@ -2,6 +2,17 @@
 
 This is a personal portfolio website built using HTML, CSS, JavaScript, and PHP, running on a local XAMPP server environment.
 
+# Current Update in progress
+
+- Project Management Dashboard: Include more detail about each project e.g. progress bar, completion status, technologies used, screenshots
+
+# Next Updates
+
+- Expanded Blog System
+- Analytics of the site
+- Details on skills
+- GitHub API
+
 ## Project Location
 
 C:\xampp\htdocs\FWT\Phase2
